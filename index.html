@@ -178,7 +178,11 @@
   @media (max-width:520px){
     .gallery-grid{grid-template-columns:1fr}
     .family-grid{grid-template-columns:1fr}
-    .topbar{display:none}
+    .topbar{
+      display: flex; /* show on mobile */
+      font-size:12px;
+      padding:6px 8px;
+    }
   }
 
 </style>
@@ -364,19 +368,19 @@
       <div class="timeline-line" aria-hidden="true"></div>
 
       <div class="tl-item">
-        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="" aria-hidden="true"></div>
         <h4>17th Nov 2002 — First Cry</h4>
         <p>Where it all began — curious eyes, came to world</p>
       </div>
 
       <div class="tl-item">
-        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="" aria-hidden="true"></div>
         <h4>2018 — 10th Passout</h4>
         <p>The start of bigger dreams and new friends.</p>
       </div>
 
       <div class="tl-item">
-        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="" aria-hidden="true"></div>
         <h4>2020 — 12th Passout</h4>
         <p>New job, new journeys, and many quiet victories.</p>
       </div>
@@ -388,6 +392,29 @@
 
     </div>
   </section>
+  <!-- About Her Section -->
+<section id="herHobbies">
+  <h2>Hobbies & Interests</h2>
+  <div class="about card">
+    <p>Anshu loves painting, traveling, and trying new recipes. Her creativity shines through in every little detail.</p>
+  </div>
+  <button class="next-btn" data-next="#herAchievements" aria-label="Next">↓</button>
+</section>
+<!-- Achievements Section -->
+<section id="herAchievements">
+  <h2>Achievements</h2>
+  <div class="about card">
+    <p>She has excelled academically, participated in numerous competitions, and has a knack for making everyone smile.</p>
+  </div>
+  <button class="next-btn" data-next="#herFavorites" aria-label="Next">↓</button>
+</section>
+<!-- Favorite Things Section -->
+<section id="herFavorites">
+  <h2>Favorite Things</h2>
+  <div class="about card">
+    <p>Her favorite book: Pride & Prejudice, Favorite color: Lavender, Favorite snack: Chocolate chip cookies.</p>
+  </div>
+</section>
 
   <footer>
     <p>Made with ❤️ for someone special </p>
